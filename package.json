@@ -1,0 +1,29 @@
+{
+  "name": "paystream-api",
+  "version": "1.0.0",
+  "description": "Automated marketplace vendor payout backend with Stripe webhook processing, tiered commission calculations, and scheduled disbursements",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "marketplace",
+    "payouts",
+    "stripe",
+    "webhooks",
+    "commissions",
+    "vendor-management"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "node-cron": "^3.0.3",
+    "stripe": "^17.5.0",
+    "uuid": "^11.1.0"
+  }
+}
